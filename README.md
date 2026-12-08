@@ -6,7 +6,7 @@
 
 ## Download
 
-Get **`capsule-1.0.0-mpc.zip`** from the [Releases](../../releases) page. Unzip it and copy the
+Download **[`capsule-1.0.0-mpc.zip`](https://github.com/Echoscape/capsule-mpc/raw/main/download/capsule-1.0.0-mpc.zip)** (also in the [`download`](download/) folder). Unzip it and copy the
 `ECHOSCAPE - VST - Capsule` folder into **VST2 Plugins** on your MPC drive.
 
 ## Screenshots
