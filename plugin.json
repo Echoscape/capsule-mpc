@@ -1,0 +1,46 @@
+{
+  "name": "Capsule",
+  "manufacturer": "ECHOSCAPE",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "ELKL",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Reverb",
+  "shortName": "Capsule",
+  "knobs": [
+    {
+      "parameter": 1,
+      "label": "Mix"
+    },
+    {
+      "parameter": 2,
+      "label": "X Morph"
+    },
+    {
+      "parameter": 3,
+      "label": "Y Morph"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 0,
+      "label": "Master"
+    },
+    {
+      "parameter": 4,
+      "label": "Width"
+    },
+    {
+      "parameter": 15,
+      "label": "A Decay"
+    }
+  ],
+  "file32": "VST/capsule-arm32.so",
+  "file64": "VST/capsule-arm64.so",
+  "description": "Capsule: 4-slot impulse-response loader with an XY morph grid, per-slot envelope, pitch, predelay, preverb, filters and EQ. Reads the sorted IR library. Akira-inspired Neo-Tokyo UI.",
+  "author": "ECHOSCAPE",
+  "url": "",
+  "license": "MIT"
+}
